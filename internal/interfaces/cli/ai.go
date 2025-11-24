@@ -4,9 +4,9 @@ import (
 	"fmt"
 
 	"github.com/spf13/cobra"
-	"github.com/vertikon/mcp-hulk/internal/application/dtos"
-	"github.com/vertikon/mcp-hulk/internal/services"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-subscription-hub/internal/application/dtos"
+	"github.com/vertikon/mcp-subscription-hub/internal/services"
+	"github.com/vertikon/mcp-subscription-hub/pkg/logger"
 	"go.uber.org/zap"
 )
 

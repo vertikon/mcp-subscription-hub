@@ -1,4 +1,4 @@
-# 📊 Relatorio de Validacao #1 - mcp-hulk
+# 📊 Relatorio de Validacao #1 - mcp-subscription-hub
 
 **Data:** 2025-11-20 11:30:36
 **Validador:** V9.4
